@@ -166,7 +166,6 @@ footer p{max-width:24em;margin-top:14px}
 .loc .g{grid-template-columns:5fr 7fr;gap:64px;align-items:stretch}.map{height:100%;min-height:460px}
 .bar{display:none}}
 @media (max-width:999px){footer{padding-bottom:110px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:1ms!important}}
 </style>
 </head>
 <body>
@@ -318,4 +317,5 @@ let pasoHero=false,enForm=false;const bar=()=>$('bar').classList.toggle('up',pas
 new IntersectionObserver(([e])=>{pasoHero=!e.isIntersecting;bar()}).observe(document.querySelector('.cta'));
 new IntersectionObserver(([e])=>{enForm=e.isIntersecting;bar()}).observe($('consulta'));
 </script>
+<script defer src="fluido.js"></script>
 </body></html>
